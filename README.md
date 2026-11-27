@@ -1,3 +1,5 @@
+
+
 # Website Pengelolaan Pemesanan dan Status Cucian pada Usaha Laundry Kiloan
 
 Proyek UAS Pemrograman Web (individu) dan bahan Kerja Praktik (KP), Program Studi Teknik Informatika, Fakultas Teknik, Universitas Tanjungpura.
@@ -11,7 +13,7 @@ Proyek UAS Pemrograman Web (individu) dan bahan Kerja Praktik (KP), Program Stud
 | Keterangan | Tautan |
 |---|---|
 | Repository GitHub | https://github.com/nindaaliyya-cyber/website-laundry-progres-2 |
-| Laporan KP (Google Drive) |(https://drive.google.com/drive/folders/1IFrjSuYcESChv1j5qVuWFmmkcAAJUcIe?usp=sharing) |
+| Laporan KP (Google Drive) | https://drive.google.com/drive/folders/1IFrjSuYcESChv1j5qVuWFmmkcAAJUcIe?usp=sharing |
 | Website hasil deployment | https://laundryniki.infinityfree.me |
 
 ## 2. Deskripsi Proyek
@@ -124,3 +126,4 @@ Hasil pengujian Black Box, pengujian hak akses, serta deployment belum dinyataka
 **Fakultas Teknik**  
 **Universitas Tanjungpura**  
 **2026**
+
