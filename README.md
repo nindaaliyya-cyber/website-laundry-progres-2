@@ -10,7 +10,7 @@ Proyek UAS Pemrograman Web (individu) dan bahan Kerja Praktik (KP), Program Stud
 
 | Keterangan | Tautan |
 |---|---|
-| Repository GitHub | https://github.com/nindaaliyya-cyber/website-laundry |
+| Repository GitHub | https://github.com/nindaaliyya-cyber/website-laundry-progres-2 |
 | Laporan KP (Google Drive) |(https://drive.google.com/drive/folders/1IFrjSuYcESChv1j5qVuWFmmkcAAJUcIe?usp=sharing) |
 | Website hasil deployment | https://laundryniki.infinityfree.me |
 
